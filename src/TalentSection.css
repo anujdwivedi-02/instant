@@ -1,0 +1,124 @@
+@media (max-width: 900px) {
+  .talent-section__overlay {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 8px 8px 8px;
+  }
+  .talent-section__left h2, .talent-section__highlight {
+    font-size: 1.3rem;
+  }
+  .talent-section__features {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .talent-section__right {
+    margin-top: 0;
+    align-items: flex-start;
+  }
+  .talent-card {
+    min-width: 140px;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .talent-card__avatar {
+    width: 32px;
+    height: 32px;
+  }
+}
+.talent-section {
+  width: 100%;
+  min-height: 600px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.talent-section__overlay {
+  width: 100%;
+  min-height: 600px;
+  background: linear-gradient(90deg, rgba(11,31,51,0.65) 60%, rgba(31,182,224,0.10)), rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 64px 40px 40px 40px;
+  gap: 32px;
+}
+
+.talent-section__left {
+  flex: 2;
+  color: var(--color-white, #fff);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 32px;
+}
+
+.talent-section__highlight {
+  color: #4FD1FF;
+  font-size: 3rem;
+  font-weight: 900;
+}
+
+.talent-section__left h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 32px;
+  line-height: 1.1;
+}
+
+.talent-section__features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 48px;
+}
+
+.talent-section__features h3 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--color-white, #fff);
+}
+
+.talent-section__features p {
+  font-size: 1.20rem;
+  color: var(--color-silver, #D1D5DB);
+  line-height: 1.5;
+}
+
+.talent-section__right {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-end;
+  justify-content: flex-start;
+  margin-top: 32px;
+}
+
+.talent-card {
+  background: #23233aee;
+  border-radius: 12px;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 220px;
+  box-shadow: 0 2px 12px rgba(31,182,224,0.12);
+}
+
+.talent-card__avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.talent-card__stars {
+  color: #ff1493;
+  font-size: 1.3rem;
+  font-weight: 700;
+}

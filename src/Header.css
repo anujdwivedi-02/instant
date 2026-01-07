@@ -1,0 +1,103 @@
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    padding: 12px 8px;
+    gap: 8px;
+  }
+  .header__logo-img {
+    width: 60px;
+    height: 60px;
+  }
+  .header__brand {
+    font-size: 1.3rem;
+  }
+  .header__btn {
+    padding: 6px 12px;
+    font-size: 0.95rem;
+  }
+}
+body {
+  background: linear-gradient(120deg, rgba(11,31,51,0.92) 60%, rgba(31,182,224,0.18)),
+              url('./bg image1.png') center center/cover no-repeat fixed;
+  min-height: 100vh;
+  color: var(--color-white, #fff);
+}
+/* Logo-Matched Color Theme */
+:root {
+  --color-bg-primary: #0B1F33;
+  --color-bg-secondary: #102A43;
+  --color-accent-blue: #1FB6E0;
+  --color-glow-blue: #4FD1FF;
+  --color-silver: #D1D5DB;
+  --color-white: #FFFFFF;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #193958;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+}
+
+.header__logo-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-right: 12px;
+    border: 1px solid var(--color-accent-blue);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px var(--color-glow-blue), 0 2px 6px var(--color-bg-secondary);
+}
+
+.header__brand {
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.header__right {
+  display: flex;
+  gap: 16px;
+}
+
+.header__btn {
+  padding: 8px 22px;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.header__btn--login {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.header__btn--login:hover {
+  background: #23233a;
+}
+
+.header__btn--signup {
+  background: #ff1493;
+  color: #fff;
+  border: none;
+}
+
+.header__btn--signup:hover {
+  background: #e0117a;
+}

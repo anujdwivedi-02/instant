@@ -1,0 +1,172 @@
+@media (max-width: 900px) {
+  .login-page {
+    flex-direction: column;
+  }
+  .login-right {
+    position: static;
+    height: 240px;
+    min-height: 180px;
+    width: 100%;
+    padding: 0;
+  }
+  .login-art {
+    height: 240px;
+    object-position: center;
+  }
+  .login-tagline {
+    position: static;
+    text-align: center;
+    font-size: 1.3rem;
+    margin-top: 8px;
+    right: unset;
+    bottom: unset;
+  }
+}
+
+@media (max-width: 600px) {
+  .login-page {
+    flex-direction: column;
+    padding: 0;
+  }
+  .login-left {
+    padding: 24px 8px;
+  }
+  .login-heading, .login-title {
+    font-size: 1.2rem;
+  }
+  .login-form, .login-social {
+    max-width: 100%;
+  }
+  .login-art {
+    height: 120px;
+  }
+  .login-tagline {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+}
+.login-page {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+}
+
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px;
+  background: #fff;
+}
+
+.login-heading {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #0B1F33;
+}
+.login-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: center;
+  color: #0B1F33;
+}
+.login-social {
+  width: 100%;
+  max-width: 340px;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.login-social.google {
+  background: #fff;
+  color: #222;
+  border: 1px solid #ddd;
+}
+.login-social.facebook {
+  background: #1877f2;
+  color: #fff;
+}
+.login-or {
+  margin: 18px 0 12px 0;
+  font-weight: 600;
+  color: #888;
+}
+.login-form {
+  width: 100%;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.login-form input[type="email"],
+.login-form input[type="password"] {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.login-btn:hover {
+  background: #0b4fa3;
+}
+.login-signup {
+  margin-top: 18px;
+  color: #444;
+  font-size: 1rem;
+}
+.login-signup a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+}
+.login-right {
+  flex: 1;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+.login-art {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  object-position: right center;
+  opacity: 0.95;
+}
+.login-tagline {
+  position: absolute;
+  bottom: 48px;
+  right: 48px;
+  color: #fff;
+  font-size: 2.2rem;
+  font-family: 'Brush Script MT', cursive, sans-serif;
+  font-weight: 700;
+  text-shadow: 0 2px 12px #000;
+  letter-spacing: 1px;
+}
